@@ -1,0 +1,6 @@
+{
+  "name": "Four Stars Online Store",
+  "description": "Complete bilingual (English & Bengali) e-commerce storefront and double-entry business management ERP system for Bangladesh retail operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
